@@ -1,0 +1,103 @@
+﻿html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #000 url("https://media.giphy.com/media/3xz2BRU6WpaxKiPzuE/giphy.gif") no-repeat center center fixed;
+    background-size: cover;
+    color: #000;
+}
+
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 200, 50, 0.5);
+}
+
+h2 {
+    text-align: center;
+    color: #FF8C00;
+    margin-bottom: 20px;
+}
+
+select, input[type="text"], input[type="date"] {
+    width: calc(50% - 12px);
+    margin: 5px;
+    padding: 10px;
+    border: 2px solid #FFA500;
+    border-radius: 8px;
+    background: #fff;
+    color: #000;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="date"] {
+    width: calc(49% - 12px);
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    background: linear-gradient(45deg, #FFD700, #FFA500);
+    border: none;
+    border-radius: 10px;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+    button:hover {
+        background: linear-gradient(45deg, #FFA500, #FFD700);
+        box-shadow: 0 0 15px #FFD700;
+    }
+
+.listview {
+    margin-top: 30px;
+    border: 2px solid #FFA500;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.listview-header, .listview-row {
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr 1fr;
+    padding: 10px;
+    align-items: center;
+}
+
+.listview-header {
+    background: #FFD700;
+    color: #000;
+    font-weight: bold;
+}
+
+.listview-row {
+    border-top: 1px solid #FFA500;
+    background: #fff;
+    color: #000;
+}
+
+    .listview-row:nth-child(even) {
+        background: #fff8dc;
+    }
+
+    .listview-row button {
+        padding: 5px 10px;
+        font-size: 0.9em;
+    }
+
+@media screen and (max-width: 700px) {
+    .listview-header, .listview-row {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(3, auto);
+    }
+
+    select, input[type="text"], input[type="date"] {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
